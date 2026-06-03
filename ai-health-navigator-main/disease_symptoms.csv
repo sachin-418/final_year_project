@@ -1,0 +1,181 @@
+Disease,Symptom
+Common Cold,runny_nose
+Common Cold,sneezing
+Common Cold,sore_throat
+Common Cold,mild_cough
+Common Cold,congestion
+Common Cold,headache
+Common Cold,fatigue
+Common Cold,low_fever
+Influenza,high_fever
+Influenza,chills
+Influenza,body_ache
+Influenza,fatigue
+Influenza,dry_cough
+Influenza,headache
+Influenza,sore_throat
+Influenza,sweating
+COVID-19,fever
+COVID-19,dry_cough
+COVID-19,loss_of_smell
+COVID-19,loss_of_taste
+COVID-19,fatigue
+COVID-19,breathing_difficulty
+COVID-19,sore_throat
+COVID-19,headache
+Pneumonia,fever
+Pneumonia,cough
+Pneumonia,chest_pain
+Pneumonia,breathing_difficulty
+Pneumonia,fatigue
+Pneumonia,mucus_cough
+Pneumonia,chills
+Pneumonia,rapid_breathing
+Asthma,wheezing
+Asthma,shortness_of_breath
+Asthma,chest_tightness
+Asthma,cough
+Asthma,night_cough
+Asthma,fatigue
+Bronchitis,persistent_cough
+Bronchitis,mucus_cough
+Bronchitis,fatigue
+Bronchitis,chest_discomfort
+Bronchitis,wheezing
+Bronchitis,mild_fever
+Tuberculosis,persistent_cough
+Tuberculosis,weight_loss
+Tuberculosis,night_sweats
+Tuberculosis,fever
+Tuberculosis,fatigue
+Tuberculosis,blood_cough
+Tuberculosis,chest_pain
+Sinusitis,facial_pain
+Sinusitis,nasal_congestion
+Sinusitis,headache
+Sinusitis,runny_nose
+Sinusitis,fever
+Sinusitis,postnasal_drip
+Allergic Rhinitis,sneezing
+Allergic Rhinitis,runny_nose
+Allergic Rhinitis,itchy_eyes
+Allergic Rhinitis,nasal_congestion
+Allergic Rhinitis,watery_eyes
+Migraine,severe_headache
+Migraine,nausea
+Migraine,vomiting
+Migraine,light_sensitivity
+Migraine,sound_sensitivity
+Migraine,blurred_vision
+Tension Headache,headache
+Tension Headache,neck_tightness
+Tension Headache,stress
+Tension Headache,scalp_tenderness
+Tension Headache,fatigue
+Dengue,high_fever
+Dengue,joint_pain
+Dengue,rash
+Dengue,headache
+Dengue,eye_pain
+Dengue,muscle_pain
+Dengue,nausea
+Malaria,high_fever
+Malaria,chills
+Malaria,sweating
+Malaria,headache
+Malaria,fatigue
+Malaria,nausea
+Malaria,body_ache
+Typhoid,persistent_fever
+Typhoid,abdominal_pain
+Typhoid,headache
+Typhoid,weakness
+Typhoid,loss_of_appetite
+Typhoid,diarrhea
+Chickenpox,itchy_rash
+Chickenpox,fever
+Chickenpox,fatigue
+Chickenpox,loss_of_appetite
+Chickenpox,blisters
+Chickenpox,headache
+Food Poisoning,vomiting
+Food Poisoning,diarrhea
+Food Poisoning,stomach_cramps
+Food Poisoning,nausea
+Food Poisoning,fever
+Food Poisoning,dehydration
+Gastritis,stomach_pain
+Gastritis,nausea
+Gastritis,bloating
+Gastritis,indigestion
+Gastritis,vomiting
+GERD,heartburn
+GERD,acid_regurgitation
+GERD,chest_discomfort
+GERD,difficulty_swallowing
+GERD,sore_throat
+Peptic Ulcer,burning_stomach_pain
+Peptic Ulcer,bloating
+Peptic Ulcer,nausea
+Peptic Ulcer,loss_of_appetite
+Peptic Ulcer,weight_loss
+IBS,abdominal_pain
+IBS,bloating
+IBS,diarrhea
+IBS,constipation
+IBS,gas
+Diabetes Type 2,excessive_thirst
+Diabetes Type 2,frequent_urination
+Diabetes Type 2,fatigue
+Diabetes Type 2,blurred_vision
+Diabetes Type 2,slow_healing
+Diabetes Type 2,increased_hunger
+Diabetes Type 2,weight_loss
+Hypoglycemia,sweating
+Hypoglycemia,shaking
+Hypoglycemia,dizziness
+Hypoglycemia,hunger
+Hypoglycemia,confusion
+Hypoglycemia,rapid_heartbeat
+Hypertension,headache
+Hypertension,dizziness
+Hypertension,blurred_vision
+Hypertension,chest_pain
+Hypertension,shortness_of_breath
+Anemia,fatigue
+Anemia,pale_skin
+Anemia,dizziness
+Anemia,shortness_of_breath
+Anemia,weakness
+Anemia,rapid_heartbeat
+UTI,burning_urination
+UTI,frequent_urination
+UTI,pelvic_pain
+UTI,cloudy_urine
+UTI,fever
+Kidney Stones,severe_flank_pain
+Kidney Stones,blood_in_urine
+Kidney Stones,nausea
+Kidney Stones,vomiting
+Kidney Stones,painful_urination
+Arthritis,joint_pain
+Arthritis,joint_stiffness
+Arthritis,swelling
+Arthritis,reduced_motion
+Arthritis,fatigue
+Conjunctivitis,red_eyes
+Conjunctivitis,itchy_eyes
+Conjunctivitis,watery_eyes
+Conjunctivitis,eye_discharge
+Conjunctivitis,light_sensitivity
+Eczema,itching
+Eczema,dry_skin
+Eczema,rash
+Eczema,redness
+Eczema,skin_cracks
+Depression,sadness
+Depression,loss_of_interest
+Depression,fatigue
+Depression,sleep_problems
+Depression,poor_concentration
+Depression,appetite_changes

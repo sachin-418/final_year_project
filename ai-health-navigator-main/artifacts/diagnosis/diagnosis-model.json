@@ -1,0 +1,704 @@
+{
+  "metadata": {
+    "trainedAt": "2026-06-02T20:05:51.581146+00:00",
+    "version": "2.0.0",
+    "sourceKnowledgeBase": "updated_knowledge_base_30_diseases.json",
+    "sourceSymptomsCsv": "disease_symptoms.csv"
+  },
+  "diseases": [
+    {
+      "disease": "Common Cold",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "runny_nose": 0.95,
+        "sneezing": 0.9,
+        "sore_throat": 0.85,
+        "mild_cough": 0.8,
+        "congestion": 0.75,
+        "headache": 0.7,
+        "fatigue": 0.65,
+        "low_fever": 0.6
+      },
+      "follow_up_questions": [
+        "Are you experiencing runny nose?",
+        "Are you experiencing sneezing?",
+        "Are you experiencing sore throat?",
+        "Are you experiencing mild cough?",
+        "Are you experiencing congestion?",
+        "Are you experiencing headache?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing low fever?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Influenza",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "high_fever": 0.95,
+        "chills": 0.9,
+        "body_ache": 0.85,
+        "fatigue": 0.8,
+        "dry_cough": 0.75,
+        "headache": 0.7,
+        "sore_throat": 0.65,
+        "sweating": 0.6
+      },
+      "follow_up_questions": [
+        "Are you experiencing high fever?",
+        "Are you experiencing chills?",
+        "Are you experiencing body ache?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing dry cough?",
+        "Are you experiencing headache?",
+        "Are you experiencing sore throat?",
+        "Are you experiencing sweating?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "COVID-19",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "fever": 0.95,
+        "dry_cough": 0.9,
+        "loss_of_smell": 0.85,
+        "loss_of_taste": 0.8,
+        "fatigue": 0.75,
+        "breathing_difficulty": 0.7,
+        "sore_throat": 0.65,
+        "headache": 0.6
+      },
+      "follow_up_questions": [
+        "Are you experiencing fever?",
+        "Are you experiencing dry cough?",
+        "Are you experiencing loss of smell?",
+        "Are you experiencing loss of taste?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing breathing difficulty?",
+        "Are you experiencing sore throat?",
+        "Are you experiencing headache?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Pneumonia",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "fever": 0.95,
+        "cough": 0.9,
+        "chest_pain": 0.85,
+        "breathing_difficulty": 0.8,
+        "fatigue": 0.75,
+        "mucus_cough": 0.7,
+        "chills": 0.65,
+        "rapid_breathing": 0.6
+      },
+      "follow_up_questions": [
+        "Are you experiencing fever?",
+        "Are you experiencing cough?",
+        "Are you experiencing chest pain?",
+        "Are you experiencing breathing difficulty?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing mucus cough?",
+        "Are you experiencing chills?",
+        "Are you experiencing rapid breathing?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Asthma",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "wheezing": 0.95,
+        "shortness_of_breath": 0.9,
+        "chest_tightness": 0.85,
+        "cough": 0.8,
+        "night_cough": 0.75,
+        "fatigue": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing wheezing?",
+        "Are you experiencing shortness of breath?",
+        "Are you experiencing chest tightness?",
+        "Are you experiencing cough?",
+        "Are you experiencing night cough?",
+        "Are you experiencing fatigue?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Bronchitis",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "persistent_cough": 0.95,
+        "mucus_cough": 0.9,
+        "fatigue": 0.85,
+        "chest_discomfort": 0.8,
+        "wheezing": 0.75,
+        "mild_fever": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing persistent cough?",
+        "Are you experiencing mucus cough?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing chest discomfort?",
+        "Are you experiencing wheezing?",
+        "Are you experiencing mild fever?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Tuberculosis",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "persistent_cough": 0.95,
+        "weight_loss": 0.9,
+        "night_sweats": 0.85,
+        "fever": 0.8,
+        "fatigue": 0.75,
+        "blood_cough": 0.7,
+        "chest_pain": 0.65
+      },
+      "follow_up_questions": [
+        "Are you experiencing persistent cough?",
+        "Are you experiencing weight loss?",
+        "Are you experiencing night sweats?",
+        "Are you experiencing fever?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing blood cough?",
+        "Are you experiencing chest pain?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Sinusitis",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "facial_pain": 0.95,
+        "nasal_congestion": 0.9,
+        "headache": 0.85,
+        "runny_nose": 0.8,
+        "fever": 0.75,
+        "postnasal_drip": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing facial pain?",
+        "Are you experiencing nasal congestion?",
+        "Are you experiencing headache?",
+        "Are you experiencing runny nose?",
+        "Are you experiencing fever?",
+        "Are you experiencing postnasal drip?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Allergic Rhinitis",
+      "category": "Respiratory",
+      "severity": "Medium",
+      "symptoms": {
+        "sneezing": 0.95,
+        "runny_nose": 0.9,
+        "itchy_eyes": 0.85,
+        "nasal_congestion": 0.8,
+        "watery_eyes": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing sneezing?",
+        "Are you experiencing runny nose?",
+        "Are you experiencing itchy eyes?",
+        "Are you experiencing nasal congestion?",
+        "Are you experiencing watery eyes?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Migraine",
+      "category": "Neurological",
+      "severity": "Medium",
+      "symptoms": {
+        "severe_headache": 0.95,
+        "nausea": 0.9,
+        "vomiting": 0.85,
+        "light_sensitivity": 0.8,
+        "sound_sensitivity": 0.75,
+        "blurred_vision": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing severe headache?",
+        "Are you experiencing nausea?",
+        "Are you experiencing vomiting?",
+        "Are you experiencing light sensitivity?",
+        "Are you experiencing sound sensitivity?",
+        "Are you experiencing blurred vision?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Tension Headache",
+      "category": "Neurological",
+      "severity": "Medium",
+      "symptoms": {
+        "headache": 0.95,
+        "neck_tightness": 0.9,
+        "stress": 0.85,
+        "scalp_tenderness": 0.8,
+        "fatigue": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing headache?",
+        "Are you experiencing neck tightness?",
+        "Are you experiencing stress?",
+        "Are you experiencing scalp tenderness?",
+        "Are you experiencing fatigue?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Dengue",
+      "category": "Infectious",
+      "severity": "Medium",
+      "symptoms": {
+        "high_fever": 0.95,
+        "joint_pain": 0.9,
+        "rash": 0.85,
+        "headache": 0.8,
+        "eye_pain": 0.75,
+        "muscle_pain": 0.7,
+        "nausea": 0.65
+      },
+      "follow_up_questions": [
+        "Are you experiencing high fever?",
+        "Are you experiencing joint pain?",
+        "Are you experiencing rash?",
+        "Are you experiencing headache?",
+        "Are you experiencing eye pain?",
+        "Are you experiencing muscle pain?",
+        "Are you experiencing nausea?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Malaria",
+      "category": "Infectious",
+      "severity": "Medium",
+      "symptoms": {
+        "high_fever": 0.95,
+        "chills": 0.9,
+        "sweating": 0.85,
+        "headache": 0.8,
+        "fatigue": 0.75,
+        "nausea": 0.7,
+        "body_ache": 0.65
+      },
+      "follow_up_questions": [
+        "Are you experiencing high fever?",
+        "Are you experiencing chills?",
+        "Are you experiencing sweating?",
+        "Are you experiencing headache?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing nausea?",
+        "Are you experiencing body ache?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Typhoid",
+      "category": "Infectious",
+      "severity": "Medium",
+      "symptoms": {
+        "persistent_fever": 0.95,
+        "abdominal_pain": 0.9,
+        "headache": 0.85,
+        "weakness": 0.8,
+        "loss_of_appetite": 0.75,
+        "diarrhea": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing persistent fever?",
+        "Are you experiencing abdominal pain?",
+        "Are you experiencing headache?",
+        "Are you experiencing weakness?",
+        "Are you experiencing loss of appetite?",
+        "Are you experiencing diarrhea?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Chickenpox",
+      "category": "Infectious",
+      "severity": "Medium",
+      "symptoms": {
+        "itchy_rash": 0.95,
+        "fever": 0.9,
+        "fatigue": 0.85,
+        "loss_of_appetite": 0.8,
+        "blisters": 0.75,
+        "headache": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing itchy rash?",
+        "Are you experiencing fever?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing loss of appetite?",
+        "Are you experiencing blisters?",
+        "Are you experiencing headache?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Food Poisoning",
+      "category": "Gastrointestinal",
+      "severity": "Medium",
+      "symptoms": {
+        "vomiting": 0.95,
+        "diarrhea": 0.9,
+        "stomach_cramps": 0.85,
+        "nausea": 0.8,
+        "fever": 0.75,
+        "dehydration": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing vomiting?",
+        "Are you experiencing diarrhea?",
+        "Are you experiencing stomach cramps?",
+        "Are you experiencing nausea?",
+        "Are you experiencing fever?",
+        "Are you experiencing dehydration?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Gastritis",
+      "category": "Gastrointestinal",
+      "severity": "Medium",
+      "symptoms": {
+        "stomach_pain": 0.95,
+        "nausea": 0.9,
+        "bloating": 0.85,
+        "indigestion": 0.8,
+        "vomiting": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing stomach pain?",
+        "Are you experiencing nausea?",
+        "Are you experiencing bloating?",
+        "Are you experiencing indigestion?",
+        "Are you experiencing vomiting?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "GERD",
+      "category": "Gastrointestinal",
+      "severity": "Medium",
+      "symptoms": {
+        "heartburn": 0.95,
+        "acid_regurgitation": 0.9,
+        "chest_discomfort": 0.85,
+        "difficulty_swallowing": 0.8,
+        "sore_throat": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing heartburn?",
+        "Are you experiencing acid regurgitation?",
+        "Are you experiencing chest discomfort?",
+        "Are you experiencing difficulty swallowing?",
+        "Are you experiencing sore throat?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Peptic Ulcer",
+      "category": "Gastrointestinal",
+      "severity": "Medium",
+      "symptoms": {
+        "burning_stomach_pain": 0.95,
+        "bloating": 0.9,
+        "nausea": 0.85,
+        "loss_of_appetite": 0.8,
+        "weight_loss": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing burning stomach pain?",
+        "Are you experiencing bloating?",
+        "Are you experiencing nausea?",
+        "Are you experiencing loss of appetite?",
+        "Are you experiencing weight loss?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "IBS",
+      "category": "Gastrointestinal",
+      "severity": "Medium",
+      "symptoms": {
+        "abdominal_pain": 0.95,
+        "bloating": 0.9,
+        "diarrhea": 0.85,
+        "constipation": 0.8,
+        "gas": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing abdominal pain?",
+        "Are you experiencing bloating?",
+        "Are you experiencing diarrhea?",
+        "Are you experiencing constipation?",
+        "Are you experiencing gas?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Diabetes Type 2",
+      "category": "Endocrine",
+      "severity": "Medium",
+      "symptoms": {
+        "excessive_thirst": 0.95,
+        "frequent_urination": 0.9,
+        "fatigue": 0.85,
+        "blurred_vision": 0.8,
+        "slow_healing": 0.75,
+        "increased_hunger": 0.7,
+        "weight_loss": 0.65
+      },
+      "follow_up_questions": [
+        "Are you experiencing excessive thirst?",
+        "Are you experiencing frequent urination?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing blurred vision?",
+        "Are you experiencing slow healing?",
+        "Are you experiencing increased hunger?",
+        "Are you experiencing weight loss?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Hypoglycemia",
+      "category": "Endocrine",
+      "severity": "Medium",
+      "symptoms": {
+        "sweating": 0.95,
+        "shaking": 0.9,
+        "dizziness": 0.85,
+        "hunger": 0.8,
+        "confusion": 0.75,
+        "rapid_heartbeat": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing sweating?",
+        "Are you experiencing shaking?",
+        "Are you experiencing dizziness?",
+        "Are you experiencing hunger?",
+        "Are you experiencing confusion?",
+        "Are you experiencing rapid heartbeat?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Hypertension",
+      "category": "Cardiovascular",
+      "severity": "Medium",
+      "symptoms": {
+        "headache": 0.95,
+        "dizziness": 0.9,
+        "blurred_vision": 0.85,
+        "chest_pain": 0.8,
+        "shortness_of_breath": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing headache?",
+        "Are you experiencing dizziness?",
+        "Are you experiencing blurred vision?",
+        "Are you experiencing chest pain?",
+        "Are you experiencing shortness of breath?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Anemia",
+      "category": "Hematological",
+      "severity": "Medium",
+      "symptoms": {
+        "fatigue": 0.95,
+        "pale_skin": 0.9,
+        "dizziness": 0.85,
+        "shortness_of_breath": 0.8,
+        "weakness": 0.75,
+        "rapid_heartbeat": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing fatigue?",
+        "Are you experiencing pale skin?",
+        "Are you experiencing dizziness?",
+        "Are you experiencing shortness of breath?",
+        "Are you experiencing weakness?",
+        "Are you experiencing rapid heartbeat?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "UTI",
+      "category": "Urinary",
+      "severity": "Medium",
+      "symptoms": {
+        "burning_urination": 0.95,
+        "frequent_urination": 0.9,
+        "pelvic_pain": 0.85,
+        "cloudy_urine": 0.8,
+        "fever": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing burning urination?",
+        "Are you experiencing frequent urination?",
+        "Are you experiencing pelvic pain?",
+        "Are you experiencing cloudy urine?",
+        "Are you experiencing fever?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Kidney Stones",
+      "category": "Urinary",
+      "severity": "Medium",
+      "symptoms": {
+        "severe_flank_pain": 0.95,
+        "blood_in_urine": 0.9,
+        "nausea": 0.85,
+        "vomiting": 0.8,
+        "painful_urination": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing severe flank pain?",
+        "Are you experiencing blood in urine?",
+        "Are you experiencing nausea?",
+        "Are you experiencing vomiting?",
+        "Are you experiencing painful urination?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Arthritis",
+      "category": "Musculoskeletal",
+      "severity": "Medium",
+      "symptoms": {
+        "joint_pain": 0.95,
+        "joint_stiffness": 0.9,
+        "swelling": 0.85,
+        "reduced_motion": 0.8,
+        "fatigue": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing joint pain?",
+        "Are you experiencing joint stiffness?",
+        "Are you experiencing swelling?",
+        "Are you experiencing reduced motion?",
+        "Are you experiencing fatigue?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Conjunctivitis",
+      "category": "Eye",
+      "severity": "Medium",
+      "symptoms": {
+        "red_eyes": 0.95,
+        "itchy_eyes": 0.9,
+        "watery_eyes": 0.85,
+        "eye_discharge": 0.8,
+        "light_sensitivity": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing red eyes?",
+        "Are you experiencing itchy eyes?",
+        "Are you experiencing watery eyes?",
+        "Are you experiencing eye discharge?",
+        "Are you experiencing light sensitivity?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Eczema",
+      "category": "Dermatological",
+      "severity": "Medium",
+      "symptoms": {
+        "itching": 0.95,
+        "dry_skin": 0.9,
+        "rash": 0.85,
+        "redness": 0.8,
+        "skin_cracks": 0.75
+      },
+      "follow_up_questions": [
+        "Are you experiencing itching?",
+        "Are you experiencing dry skin?",
+        "Are you experiencing rash?",
+        "Are you experiencing redness?",
+        "Are you experiencing skin cracks?"
+      ],
+      "certainty_factor": 0.85
+    },
+    {
+      "disease": "Depression",
+      "category": "Mental Health",
+      "severity": "Medium",
+      "symptoms": {
+        "sadness": 0.95,
+        "loss_of_interest": 0.9,
+        "fatigue": 0.85,
+        "sleep_problems": 0.8,
+        "poor_concentration": 0.75,
+        "appetite_changes": 0.7
+      },
+      "follow_up_questions": [
+        "Are you experiencing sadness?",
+        "Are you experiencing loss of interest?",
+        "Are you experiencing fatigue?",
+        "Are you experiencing sleep problems?",
+        "Are you experiencing poor concentration?",
+        "Are you experiencing appetite changes?"
+      ],
+      "certainty_factor": 0.85
+    }
+  ],
+  "question_rules": [
+    {
+      "if_symptoms": [
+        "fever",
+        "cough"
+      ],
+      "ask": "Do you have breathing difficulty?"
+    },
+    {
+      "if_symptoms": [
+        "headache"
+      ],
+      "ask": "Are you sensitive to bright light?"
+    },
+    {
+      "if_symptoms": [
+        "vomiting",
+        "diarrhea"
+      ],
+      "ask": "Do you have stomach cramps?"
+    },
+    {
+      "if_symptoms": [
+        "joint_pain"
+      ],
+      "ask": "Do you have swelling around the joints?"
+    },
+    {
+      "if_symptoms": [
+        "frequent_urination"
+      ],
+      "ask": "Are you experiencing excessive thirst?"
+    }
+  ]
+}
